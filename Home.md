@@ -7,7 +7,7 @@
 |-------------------------------------|-------------------------------|---------|
 |Cristian Estivend Velandia Guacaneme |c.velandiag@uniandes.edu.co    |DevOps|
 |Jose Esau Bedoya Vergara             |je.bedoya@uniandes.edu.co      |TL Back-End|
-|Carlos Arturo Castro Vasquez         |ca.castrov12@uniandes.edu.co   |mobile|
+|Carlos Arturo Castro Vasquez         |ca.castrov12@uniandes.edu.co   |TL Mobile|
 |Daniel Andres Huertas Mercado        |d.huertasm@uniandes.edu.co     |TL Front-End|
 
 ### Flujo de trabajo 

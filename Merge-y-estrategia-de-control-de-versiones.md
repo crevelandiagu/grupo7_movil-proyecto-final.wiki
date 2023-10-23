@@ -51,25 +51,25 @@ solo se creará un ralease y un tag cuando se haga el Github Actions de dev a ma
 
 <img width="619" alt="image" src="https://github.com/crevelandiagu/grupo7_movil-proyecto-final/assets/98715201/e61974c6-690b-47a0-9623-9d39b50cc25c">
 
-# Numero de release y tags 
+# Número de release y tags 
 
-Como se save se tiene la buena practica de crear las version con:
+Con base en los acuerdos del equipo, se tiene la buena práctica de crear las versiones con:
 
 ```
 core = v major "." minor "." patch
 ```
 
-- Cada vez que se lance una rama fix/FIX** a develop este aumentara el numero patch 
+- Cada vez que se lance una rama fix/FIX** a develop este aumentará el número patch 
 
-- Cada vez que se lance una rama feature/PROY** a develop este aumentara el numero minor 
+- Cada vez que se lance una rama feature/PROY** a develop este aumentará el número minor 
 
-- Cada vez que se lance una rama develop a main este aumentara el numero major
+- Cada vez que se lance una rama develop a main este aumentará el número major
 
-Esto se modificara en cada uno de los archivos que se comentara a continuación
+Esto se modificará en cada uno de los archivos que se comentará a continuación:
 
-- para back = setup.py -> version='0.0.0',
+- Para back = setup.py -> version='0.0.0',
 
-- para front = package.json -> "version": "0.0.0",
+- Para front = package.json -> "version": "0.0.0",
 
-- para móvil = pubspec.yaml ->  "version": "0.0.0"
+- Para móvil = pubspec.yaml ->  "version": "0.0.0"
 

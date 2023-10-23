@@ -47,10 +47,24 @@ Se creará un tag cada que se despliegue una rama feature/PROY** o fix/FIX**
 
 # Releases develop a main
 
-solo se creará un realease y un tag cuando se haga el Github Actions de dev a main 
+solo se creará un ralease y un tag cuando se haga el Github Actions de dev a main 
 
 <img width="619" alt="image" src="https://github.com/crevelandiagu/grupo7_movil-proyecto-final/assets/98715201/e61974c6-690b-47a0-9623-9d39b50cc25c">
 
 # numero de release y tags 
 
-Cada vez que se lance una rama feature/PROY** a develop este aumentara el numero 
+Como se save se tiene la buena practica de crear las version con:
+
+```
+core = v major "." minor "." patch
+```
+
+Cada vez que se lance una rama fix/FIX** a develop este aumentara el numero patch
+Cada vez que se lance una rama feature/PROY** a develop este aumentara el numero minor 
+Cada vez que se lance una rama develop a main este aumentara el numero major
+
+Esto se modificara en cada uno de los archivos que se comentara a continuación
+para back = setup.py -> version='0.0.0',
+para front = package.json -> "version": "0.0.0",
+para móvil = pubspec.yaml ->  "version": "0.0.0"
+

@@ -51,3 +51,6 @@ solo se creará un realease y un tag cuando se haga el Github Actions de dev a m
 
 <img width="619" alt="image" src="https://github.com/crevelandiagu/grupo7_movil-proyecto-final/assets/98715201/e61974c6-690b-47a0-9623-9d39b50cc25c">
 
+# numero de release y tags 
+
+Cada vez que se lance una rama feature/PROY** a develop este aumentara el numero 

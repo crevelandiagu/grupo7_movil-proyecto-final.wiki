@@ -35,8 +35,19 @@ merge a dev
 
 # Merge develop a main
 
-# tags
+En esta github actions de correr los test de todos los microservisios y si pasa se hara el merge de develop a main automaticamente:
+NOTA: Solo pasara como en el caso anterior si los test son mayor a 70%
 
-# releases 
+# tags de feature/PROY** o fix/FIX** a develop
 
-# 
+Se creara un tag cada que se despliegue una rama feature/PROY** o fix/FIX** 
+
+<img width="622" alt="image" src="https://github.com/crevelandiagu/grupo7_movil-proyecto-final/assets/98715201/56c49421-1942-4621-a03a-75db1e54019a">
+
+
+# releases develop a main
+
+solo se creara un realease y un tag cuando se haga el github actions de dev a main 
+
+<img width="619" alt="image" src="https://github.com/crevelandiagu/grupo7_movil-proyecto-final/assets/98715201/e61974c6-690b-47a0-9623-9d39b50cc25c">
+

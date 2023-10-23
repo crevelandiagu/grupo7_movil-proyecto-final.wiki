@@ -51,7 +51,7 @@ solo se creará un ralease y un tag cuando se haga el Github Actions de dev a ma
 
 <img width="619" alt="image" src="https://github.com/crevelandiagu/grupo7_movil-proyecto-final/assets/98715201/e61974c6-690b-47a0-9623-9d39b50cc25c">
 
-# numero de release y tags 
+# Numero de release y tags 
 
 Como se save se tiene la buena practica de crear las version con:
 

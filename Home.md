@@ -36,4 +36,6 @@
 | merge a develop      |  Pipelines definido para el proposito o integrante del equipo | cuando el cambio es estable  | Repositorio principal   |
 | merge a main       | Pipelines definido para el proposito o integrante del equipo  | cuando develop este  estable  | Repositorio principal   |
 | Version Tag GitHub   **version core** = **v** **major** "."  **minor** "." **patch**  | Integrantes del equipo  | cuando se termina el sprint se cambia **major** cuando se entregan nuevas funcionalidades  **minor** y  correcciones de errores  **patch**| Repositorio principal   |
-                                     
+     
+
+[Merge y estrategia de control de versiones](Merge y estrategia de control de versiones)                                
